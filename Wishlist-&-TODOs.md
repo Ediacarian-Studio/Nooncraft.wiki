@@ -116,6 +116,6 @@ This page is for managing TODOs and Wishlist items
 6. [ ] Mansus: The Chamber of Ways 漫宿：道路之室
 
 ### Dimensions维度：
-1. [ ] Waking World醒时世界
+1. [ ] Waking World 醒时世界
 2. [ ] Mansus 漫宿
 3. [ ] ~~Void Realm~~ ~~虚界~~
