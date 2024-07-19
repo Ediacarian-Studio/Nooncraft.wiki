@@ -12,7 +12,7 @@ This page is for managing TODOs and Wishlist items
 7. [ ] Seasonal effects 季节效果
 8. [ ] Weather effects 天气效果
 
-### Player Capacities
+### Player Capacities玩家能力:
 1. [ ] [Moth][Active in Mansus] Feel tracks in the Wood, show tracks from moth to find the Well or the Temple of the Wheel 
 
     【蛾】【漫宿内激活】在林地里寻路，感知飞蛾的声音与轨迹来寻找井或转轮之寺
