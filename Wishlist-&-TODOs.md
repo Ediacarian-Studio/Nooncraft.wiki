@@ -12,6 +12,11 @@ This page is for managing TODOs and Wishlist items
 7. [ ] Seasonal effects 季节效果
 8. [ ] Weather effects 天气效果
 
+### Player Capacities
+1. [ ] [Moth][Active in Mansus] Feel tracks in the Wood, show tracks from moth to find the Well or the Temple of the Wheel 
+
+    【蛾】【漫宿内激活】在林地里寻路，感知飞蛾的声音与轨迹来寻找井或转轮之寺
+
 ### GUI图形用户界面：
 1. [ ] ~~Manual~~（There won't be any, because AK didn't make such things either.） ~~说明手册~~（不会有的，因为AK也没做这种东西）
 2. [ ] Personal info interface: assets, social connections, Soul Essences, skills 个人信息界面：资产，社会联系，魂质，技能
